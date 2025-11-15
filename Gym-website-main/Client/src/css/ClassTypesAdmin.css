@@ -1,0 +1,353 @@
+/* .class-types-admin {
+    direction: rtl;
+    width: 100%;
+    min-height: 82vh;
+    padding: 20px;
+    font-family: 'Varela Round', sans-serif;
+    background-color: white;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.class-types-admin h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #222;
+    margin-bottom: 30px;
+    text-align: right;
+}
+
+.class-types-layout {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 40px;
+    flex: 1;
+}
+
+.add-class-type-form {
+    margin-top: 50px;
+    width: 280px;
+    background-color: #f8f8f8;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex-shrink: 0;
+    height: max-content;
+}
+
+.add-class-type-form h1{
+    font-size: 25px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.add-class-type-form input,
+.add-class-type-form textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    font-family: inherit;
+    color: #222;
+}
+
+.add-class-type-form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.add-class-type-form button {
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #d4af37;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.add-class-type-form button:hover {
+    background-color: #bfa034;
+}
+
+.class-types-list {
+    display: grid;
+    grid-template-columns: repeat(4, 300px);
+    gap: 24px;
+    justify-content: center;
+    overflow-y: auto;
+    padding-bottom: 10px;
+}
+
+
+.class-type-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.class-type-card h3 {
+    font-size: 18px;
+    color: #222;
+    font-weight: bold;
+}
+
+.class-type-card p {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.4;
+    display: flex;
+    align-items: center;
+}
+
+.class-type-card p svg {
+    margin-left: 6px;
+    flex-shrink: 0;
+}
+
+.class-type-card strong {
+    font-weight: bold;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.class-type-card:hover .class-type-image-full {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 16px;
+    text-align: right;
+    margin-top: 150px;
+}
+
+.header-icon {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.class-type-card {
+    position: relative;
+    overflow: hidden;
+    border: 2px solid #d4af37;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    height: 300px;
+    width: 300px;
+    background-color: #fffcf7;
+    border-radius: 0 0 8px 8px;
+    box-shadow: inset 0 0 8px rgba(212, 175, 55, 0.3);
+}
+
+.class-type-card .card-background {
+    position: absolute;
+    inset: 0;
+    background-image: url('https://rotemprifer.co.il/wp-content/uploads/2021/11/IMG_0911-Edit-Edit-Edit.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.5); 
+    z-index: 0;
+}
+
+.class-type-card .card-content,
+.class-type-card .header-icon {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+}
+
+.class-type-card h3,
+.class-type-card h4,
+.class-type-card p {
+    color: #fff;
+} */
+
+
+.class-types-admin {
+    direction: rtl;
+    width: 100%;
+    min-height: 82vh;
+    padding: 2vh 2vw;
+    font-family: 'Varela Round', sans-serif;
+    background-color: white;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.class-types-admin h1 {
+    font-size: 3vh;
+    font-weight: bold;
+    color: #222;
+    margin-bottom: 3vh;
+    text-align: right;
+    width: 100%;
+}
+
+.class-types-layout {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 3vw;
+    flex: 1;
+    width: 100%;
+}
+
+.add-class-type-form {
+    margin-top: 5vh;
+    width: 18vw;
+    background-color: #f8f8f8;
+    padding: 2vh 2vw;
+    border-radius: 12px;
+    box-shadow: 0 0.2vh 0.6vh rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 1.2vh;
+    flex-shrink: 0;
+    height: max-content;
+}
+
+.add-class-type-form h1 {
+    font-size: 2.8vh;
+    margin-top: 1vh;
+    margin-bottom: 0.5vh;
+}
+
+.add-class-type-form input,
+.add-class-type-form textarea {
+    padding: 1vh;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1.4vh;
+    font-family: inherit;
+    color: #222;
+}
+
+.add-class-type-form textarea {
+    resize: vertical;
+    min-height: 8vh;
+}
+
+.add-class-type-form button {
+    padding: 1.2vh;
+    border-radius: 8px;
+    background-color: #d4af37;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 2vh;
+    transition: background-color 0.3s ease;
+}
+
+.add-class-type-form button:hover {
+    background-color: #bfa034;
+}
+
+.class-types-list {
+    display: grid;
+    grid-template-columns: repeat(4, 18vw);
+    gap: 1vw 0.8vh;
+    justify-content: center;
+    overflow-y: visible; 
+    padding-bottom: 1vh;
+    width: 100%;
+    margin-top: 5vh;
+}
+
+
+.class-type-card {
+    position: relative;
+    overflow: hidden;
+    border: 0.3vh solid #d4af37;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 0.2vh 0.6vh rgba(0, 0, 0, 0.07);
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    height: 32vh;
+    width: 17vw;
+    background-color: #fffcf7;
+    box-shadow: inset 0 0 0.8vh rgba(212, 175, 55, 0.3);
+}
+
+.class-type-card:hover {
+    box-shadow: 0 0.4vh 1.2vh rgba(0, 0, 0, 0.15);
+}
+
+.class-type-card h3 {
+    font-size: 2.2vh;
+    color: #222;
+    font-weight: bold;
+}
+
+.class-type-card p {
+    margin-bottom: 1vh;
+    font-size: 1.5vh;
+    color: #555;
+    line-height: 1.4;
+    display: flex;
+    align-items: center;
+}
+
+.class-type-card p svg {
+    margin-left: 0.5vw;
+    flex-shrink: 0;
+}
+
+.class-type-card strong {
+    font-weight: bold;
+    font-size: 1.8vh;
+    font-family: Arial, sans-serif;
+}
+
+.class-type-card:hover .class-type-image-full {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 1.6vh;
+    text-align: right;
+    margin-top: 15vh;
+}
+
+.header-icon {
+    display: flex;
+    justify-content: center;
+    margin-top: 5vh;
+}
+
+.class-type-card .card-background {
+    position: absolute;
+    inset: 0;
+    background-image: url('https://rotemprifer.co.il/wp-content/uploads/2021/11/IMG_0911-Edit-Edit-Edit.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.5);
+    z-index: 0;
+}
+
+.class-type-card .card-content,
+.class-type-card .header-icon {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+}
+
+.class-type-card h3,
+.class-type-card h4,
+.class-type-card p {
+    color: #fff;
+}

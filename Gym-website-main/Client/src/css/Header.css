@@ -1,0 +1,544 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fcfcfc;
+    color: #222;
+    padding: 2px 10px;
+    direction: rtl;
+    font-family: 'Varela Round', sans-serif;
+    width: 100%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header img {
+    width: 140px;
+    height: auto;
+}
+
+.logo-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-img {
+    width: 140px;
+    height: auto;
+}
+
+.host-nav {
+    display: flex;
+    gap: 16px;
+    font-size: 20px;
+    font-weight: bold;
+    align-items: center;
+    line-height: 1;
+}
+
+.host-nav a {
+    color: #222;
+    text-decoration: none;
+    position: relative;
+    padding: 0 12px;
+    transition: color 0.3s;
+}
+
+.host-nav a:not(:first-child)::after,
+.host-nav span.login-button:not(:first-child)::after {
+    content: "|";
+    position: absolute;
+    left: 100%;
+    top: 0;
+    padding-left: 12px;
+    color: #aaa;
+}
+
+.admin-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0 20px;
+}
+
+.admin-container nav.host-nav {
+    flex: 1;
+    margin-right: 220px;
+    display: flex;
+}
+
+.trainer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0 20px;
+}
+
+.trainer-container nav.host-nav {
+    flex: 1;
+    margin-right: 330px;
+    display: flex;
+}
+
+header div p {
+    font-size: 16px;
+    color: #222;
+    margin: 5px;
+}
+
+.phone-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, #d4af37, #bfa34a);
+    padding: 6px 14px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(191, 163, 74, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.phone-container:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 14px rgba(191, 163, 74, 0.8);
+}
+
+.phone-icon {
+    width: 24px;
+    height: 24px;
+    filter: brightness(0) invert(1);
+}
+
+.phone-container p {
+    font-size: 16px;
+    color: white;
+    font-weight: 700;
+    margin: 0;
+    user-select: none;
+}
+
+.login-button {
+    color: #222;
+    text-decoration: none;
+    cursor: pointer;
+    padding: 0 12px;
+    font-size: 20px;
+    font-weight: bold;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.login-button:hover {
+    color: #d4af37;
+}
+
+.login-wrapper {
+    position: relative;
+}
+
+.login-popover {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #fcfcfc;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    padding: 12px;
+    z-index: 1500;
+    width: 240px;
+    margin-top: 8px;
+}
+
+.user-display {
+    position: relative;
+    cursor: pointer;
+    margin: 0 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.user-button {
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    margin-left: 16px;
+}
+
+.user-icon {
+    font-size: 32px;
+    color: #222;
+    transition: color 0.3s ease;
+}
+
+.user-icon:hover {
+    color: #d4af37;
+}
+
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-right: 20px;
+}
+
+
+.username-popup {
+    position: absolute;
+    top: 110%;
+    right: 0;
+    background: linear-gradient(135deg, #ffffff, #f9f9f9);
+    color: #333;
+    font-weight: 500;
+    padding: 12px 16px;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    margin-top: 8px;
+    z-index: 2000;
+    min-width: 180px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 16px;
+}
+
+.username-popup div:first-child {
+    font-weight: bold;
+    font-size: 17px;
+    color: #222;
+    margin-bottom: 4px;
+    text-align: right;
+}
+
+.username-popup .update-details-btn {
+    background-color: #d4af37;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    margin-top: 8px;
+}
+
+.username-popup .update-details-btn:hover {
+    background-color: #c2992b;
+}
+
+.renew-subscription-btn {
+    margin-top: 8px;
+    padding: 6px 12px;
+    background-color: #d4af37;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.renew-subscription-btn:hover {
+    background-color: #c2992b;
+} */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fcfcfc;
+    color: #222;
+    padding: 1.5vh 2vw;
+    direction: rtl;
+    font-family: 'Varela Round', sans-serif;
+    width: 100%;
+    height: 20vh;
+    box-shadow: 0 0.8vh 1.6vh rgba(0, 0, 0, 0.1);
+}
+
+header img {
+    width: 10vw;
+    max-width: 160px;
+    height: auto;
+}
+
+.logo-user {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+}
+
+.logo-img {
+    margin-right: 0;
+    width: 10vw;
+    max-width: 160px;
+    height: auto;
+}
+
+.host-nav ,
+.host-nav-member,
+.host-nav-trainer,
+.host-nav-admin{
+    display: flex;
+    gap: 1.2vw;
+    font-size: 3vh;
+    font-weight: bold;
+    align-items: center;
+    line-height: 1;
+}
+
+.host-nav a,
+.host-nav-member a ,
+.host-nav-trainer a,
+.host-nav-admin a
+{
+    color: #222;
+    text-decoration: none;
+    position: relative;
+    padding: 0 1vw;
+    transition: color 0.3s;
+}
+
+.host-nav-admin a.active {
+  color: #b5881f;
+  font-weight: 600;
+}
+
+
+.host-nav a:not(:first-child)::after,
+.host-nav span.login-button:not(:first-child)::after {
+    content: "|";
+    position: absolute;
+    left: 100%;
+    top: 0;
+    padding-left: 1vw;
+    color: #aaa;
+}
+
+.host-nav-member a:not(:first-child)::after,
+.host-nav-member span.login-button:not(:first-child)::after {
+    content: "|";
+    position: absolute;
+    left: 100%;
+    top: 0;
+    padding-left: 1vw;
+    color: #aaa;
+}
+.host-nav-trainer a:not(:first-child)::after,
+.host-nav-trainer span.login-button:not(:first-child)::after {
+    content: "|";
+    position: absolute;
+    left: 100%;
+    top: 0;
+    padding-left: 1vw;
+    color: #aaa;
+}
+.host-nav-admin a:not(:first-child)::after,
+.host-nav-admin span.login-button:not(:first-child)::after {
+    content: "|";
+    position: absolute;
+    left: 100%;
+    top: 0;
+    padding-left: 1vw;
+    color: #aaa;
+}
+
+
+.admin-container,
+.trainer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0 2vw;
+}
+
+.admin-container nav.host-nav {
+    flex: 1;
+    margin-right: 14vw;
+    display: flex;
+}
+
+.trainer-container nav.host-nav {
+    flex: 1;
+    margin-right: 22vw;
+    display: flex;
+}
+
+header div p {
+    font-size: 2vh;
+    color: #222;
+    margin: 0.4vh 0;
+}
+
+.phone-container {
+    display: flex;
+    align-items: center;
+    gap: 0.8vw;
+    background: linear-gradient(135deg, #d4af37, #bfa34a);
+    padding: 0.5vh 1.2vw;
+    border-radius: 1.5vh;
+    box-shadow: 0 1.5vh 3vh rgba(191, 163, 74, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.phone-container:hover {
+    transform: scale(1.1);
+    box-shadow: 0 2.2vh 4.4vh rgba(191, 163, 74, 0.8);
+}
+
+.phone-icon {
+    width: 2vw;
+    max-width: 28px;
+    height: auto;
+    filter: brightness(0) invert(1);
+}
+
+.phone-container p {
+    font-size: 2vh;
+    color: white;
+    font-weight: 700;
+    margin: 0;
+    user-select: none;
+}
+
+.login-button {
+    color: #222;
+    text-decoration: none;
+    cursor: pointer;
+    padding: 0 1vw;
+    font-size: 3vh;
+    font-weight: bold;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.login-button:hover {
+    color: #d4af37;
+}
+
+.login-wrapper {
+    position: relative;
+}
+
+.login-popover {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #fcfcfc;
+    border: 0.12vh solid #ddd;
+    border-radius: 1.5vh;
+    box-shadow: 0 2vh 4vh rgba(0, 0, 0, 0.15);
+    padding: 1.2vh 1.2vw;
+    z-index: 1500;
+    width: 18vw;
+    max-width: 260px;
+    margin-top: 0.7vh;
+}
+
+.user-display {
+    position: relative;
+    cursor: pointer;
+    margin: 0 1.2vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.user-button {
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    margin-left: 1.2vw;
+}
+
+.user-icon {
+    font-size: 3.5vh;
+    color: #222;
+    transition: color 0.3s ease;
+}
+
+.user-icon:hover {
+    color: #d4af37;
+}
+
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+    margin-right: 0vw;
+}
+
+.username-popup {
+    position: absolute;
+    top: 110%;
+    right: 0;
+    background: linear-gradient(135deg, #ffffff, #f9f9f9);
+    color: #333;
+    font-weight: 500;
+    padding: 1.4vh 1.2vw;
+    border-radius: 1.5vh;
+    box-shadow: 0 2vh 4vh rgba(0, 0, 0, 0.1);
+    margin-top: 0.7vh;
+    z-index: 2000;
+    min-width: 14vw;
+    max-width: 260px;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+    font-size: 2vh;
+}
+
+.username-popup div:first-child {
+    font-weight: bold;
+    font-size: 2.2vh;
+    color: #222;
+    margin-bottom: 0.5vh;
+    text-align: right;
+}
+
+.username-popup .update-details-btn,
+.renew-subscription-btn {
+    margin-top: 0.7vh;
+    padding: 0.8vh 1.2vw;
+    background-color: #d4af37;
+    color: white;
+    border: none;
+    border-radius: 0.7vh;
+    cursor: pointer;
+    font-size: 2vh;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    text-align: center;
+}
+
+.username-popup .update-details-btn:hover,
+.renew-subscription-btn:hover {
+    background-color: #c2992b;
+}

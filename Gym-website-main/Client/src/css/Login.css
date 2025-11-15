@@ -1,0 +1,231 @@
+ /* @import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.login-modal {
+    all: unset;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 35vh;
+    background-color: #fff;
+}
+
+.login-modal-content {
+    all: unset;
+    display: block;
+    font-family: 'Varela Round', sans-serif;
+    direction: rtl;
+    background: #fff;
+    border-radius: 12px;
+    width: 320px;
+}
+
+.login-modal-content h1 {
+    font-size: 22px;
+    text-align: center;
+    color: #222;
+    margin-bottom: 16px;
+}
+
+.form-group {
+    text-align: right;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.button-login {
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(135deg, #d4af37, #bfa34a);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.button-login:hover {
+    background: linear-gradient(135deg, #bfa34a, #d4af37);
+}
+
+.error-message {
+    color: red;
+    margin-bottom: 8px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.register-link {
+    margin-top: 8px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.register-link a {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+.close-button {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #333;
+}
+.field-error {
+    color: red;
+    font-size: 0.85em;
+    margin-top: 2px;
+  }
+   */
+
+   @import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.login-modal {
+    all: unset;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 35vh; 
+    background-color: #fff;
+    position: relative;
+}
+
+.login-modal-content {
+    all: unset;
+    display: block;
+    font-family: 'Varela Round', sans-serif;
+    direction: rtl;
+    background: #fff;
+    border-radius: 1.2vh;
+    width: 20vw; 
+    max-width: 320px; 
+    padding: 1vh 1vw;
+    box-sizing: border-box;
+}
+
+.login-modal-content h1 {
+    font-size: 2.2vh; 
+    text-align: center;
+    color: #222;
+    margin-bottom: 1.6vh; 
+}
+
+.form-group {
+    text-align: right;
+    margin-top: 1vh;
+    margin-bottom: 1vh;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: #222;
+    margin-bottom: 1vh;
+    font-size: 1.6vh; 
+}
+
+.form-group input {
+    width: 100%;
+    padding: 1vh;
+    border: 0.13vh solid #ccc; 
+    border-radius: 0.6vh; 
+    font-size: 2vh; 
+    margin-bottom: 1.5vh;
+    box-sizing: border-box;
+}
+
+.button-login {
+    width: 100%;
+    padding: 1vh 0;
+    background: linear-gradient(135deg, #d4af37, #bfa34a);
+    border: none;
+    border-radius: 0.8vh; 
+    color: #fff;
+    font-weight: bold;
+    font-size: 2vh; 
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.button-login:hover {
+    background: linear-gradient(135deg, #bfa34a, #d4af37);
+}
+
+.error-message {
+    color: red;
+    margin-bottom: 0.8vh;
+    font-size: 1.2vh; 
+    text-align: center;
+}
+
+.register-link {
+    margin-top: 0.8vh;
+    font-size: 1.2vh; 
+    text-align: center;
+}
+
+.register-link a {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+.close-button {
+    position: absolute;
+    top: 1.6vh; 
+    left: 1.6vh;
+    background: none;
+    border: none;
+    font-size: 2.2vh; 
+    cursor: pointer;
+    color: #333;
+}
+
+.field-error {
+    color: red;
+    font-size: 1.1vh; 
+    margin-top: 0.3vh;
+}

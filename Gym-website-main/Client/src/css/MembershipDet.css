@@ -1,0 +1,122 @@
+/* .membership-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  direction: rtl;
+  flex-direction: column;
+  margin-bottom: 5%;
+  margin-top: 5%;
+}
+
+.membershipTypes-container
+{
+  display: flex;
+}
+.membership-link {
+  position: relative;
+  text-decoration: none;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 70px;
+}
+
+.membership-link:not(:first-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  border-right: 2px solid rgba(236, 223, 178, 0.8); 
+  height: 100px;                 
+  user-select: none;
+  padding-left: 12px;
+}
+.membership-container h1{
+  font-family: 'Varela Round', sans-serif;
+
+}
+.link-content img {
+  width: 80px;
+  height: auto;
+  margin-bottom: 6px;
+}
+
+.link-content h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.membership-link h3 {
+  color: #333; 
+  transition: color 0.3s ease;
+}
+
+.membership-link:hover h3 {
+  color: rgba(191, 163, 74, 0.8); 
+}
+ */
+
+ .membership-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3vw;
+  direction: rtl;
+  flex-direction: column;
+  margin-bottom: 4vh;
+  margin-top: 4vh;
+}
+
+.membershipTypes-container {
+  display: flex;
+}
+
+.membership-link {
+  position: relative;
+  text-decoration: none;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 4.5vw;
+}
+
+.membership-link:not(:first-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  border-right: 0.2vh solid rgba(236, 223, 178, 0.8);
+  height: 10vh;
+  user-select: none;
+  padding-left: 0.8vw;
+}
+
+.membership-container h1 {
+  font-family: 'Varela Round', sans-serif;
+  font-size: 4vh; /* היה 3.5vh */
+}
+
+.link-content img {
+  width: 6.5vw;
+  height: auto;
+  margin-bottom: 0.6vh;
+}
+
+.link-content h3 {
+  margin: 0;
+  font-size: 2vh; /* היה 1.7vh */
+}
+
+.membership-link h3 {
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.membership-link:hover h3 {
+  color: rgba(191, 163, 74, 0.8);
+}

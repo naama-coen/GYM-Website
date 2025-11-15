@@ -1,0 +1,235 @@
+/* .contact-messages-admin {
+  direction: rtl;
+  width: 100%;
+  min-height: 82vh;
+  padding: 1px 10px;
+  font-family: 'Varela Round', sans-serif;
+  text-align: center;
+  color: #222;
+  background-color: white;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.contact-messages-admin h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 40px 0 20px;
+  color: #222;
+  text-align: right;
+  margin-right: 110px;
+  width: fit-content;
+}
+
+
+.messages-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: flex-start;
+  margin-right: 110px;
+
+}
+
+.contact-message-card {
+  flex: 1 1 280px;
+  max-width: 280px;
+  border: 2px solid #d4af37;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin: 16px 0;
+  text-align: right;
+  background-color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+  transition: box-shadow 0.3s ease;
+}
+
+.contact-message-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.pagination_contact_request {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin: 40px auto 0;
+  margin-top: auto;
+  padding-bottom: 60px;
+}
+
+.pagination_contact_request button {
+  background-color: #d4af37;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Varela Round', sans-serif;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.pagination_contact_request button:disabled {
+  background-color: #f0e7b9;
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+.pagination_contact_request button:hover:not(:disabled) {
+  background-color: #bfa034;
+}
+
+.pagination_contact_request span {
+  font-family: 'Varela Round', sans-serif;
+}
+
+.contact-message-card p.treated-button {
+  margin-top: 16px;
+  background-color: #ffffff;
+  color: black;
+  padding: 5px 15px;
+  border-radius: 10px;
+  border: 2px solid rgba(192, 154, 18, 0.5);
+  cursor: pointer;
+  display: inline-block;
+  text-align: center;
+  align-items: center;
+  font-weight: bold;
+  font-family: 'Varela Round', sans-serif;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.contact-message-card p.treated-button:hover {
+  background-color: #f1e5bc;
+}
+
+.contact-message-card strong {
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+} */
+
+
+.contact-messages-admin {
+  direction: rtl;
+  width: 100%;
+  min-height: 80vh;
+  padding: 0.1vh 1vw;
+  font-family: 'Varela Round', sans-serif;
+  text-align: center;
+  color: #222;
+  background-color: white;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.contact-messages-admin h1 {
+  font-size: 4vh;
+  font-weight: bold;
+  margin: 4vh 0 2vh;
+  color: #222;
+  text-align: right;
+  margin-right: 6vw;
+  width: fit-content;
+}
+
+
+.messages-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3vh;
+  justify-content: flex-start;
+  margin-right: 6vw;
+
+}
+
+.contact-message-card {
+  flex: 1 1 16vw;
+  max-width: 16vw;
+  border: 2px solid #d4af37;
+  border-radius: 1.2vh;
+  padding: 2vh 1.5vw;
+  margin: 1vh 0;
+  text-align: right;
+  background-color: white;
+  box-shadow: 0 0.2vh 0.3vw rgba(0, 0, 0, 0.07);
+  transition: box-shadow 0.3s ease;
+}
+
+.contact-message-card:hover {
+  box-shadow: 0 0.2vh 0.3vw rgba(0, 0, 0, 0.15);
+}
+
+.pagination_contact_request {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3vh;
+  margin: 5vh auto 0;
+  margin-top: auto;
+  padding-bottom: 6vh;
+}
+
+.pagination_contact_request button {
+  background-color: #d4af37;
+  color: white;
+  border: none;
+  border-radius: 3vh;
+  padding: 1.5vh 2vw;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.8vh;
+  font-family: 'Varela Round', sans-serif;
+  font-size: 2vh;
+  transition: background-color 0.3s ease;
+}
+
+.pagination_contact_request button:disabled {
+  background-color: #f0e7b9;
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+.pagination_contact_request button:hover:not(:disabled) {
+  background-color: #bfa034;
+}
+
+.pagination_contact_request span {
+  font-family: 'Varela Round', sans-serif;
+}
+
+.contact-message-card p.treated-button {
+  margin-top: 2vh;
+  background-color: #ffffff;
+  color: black;
+  padding: 0.5vh 1vw;
+  border-radius: 1vh;
+  border: 0.3vh solid rgba(192, 154, 18, 0.5);
+  cursor: pointer;
+  display: inline-block;
+  text-align: center;
+  align-items: center;
+  font-weight: bold;
+  font-family: 'Varela Round', sans-serif;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 0.3vh 0.6vh rgba(0, 0, 0, 0.1);
+}
+
+.contact-message-card p.treated-button:hover {
+  background-color: #f1e5bc;
+}
+
+.contact-message-card strong {
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+}

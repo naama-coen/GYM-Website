@@ -1,0 +1,238 @@
+/* .image-slider {
+    position: relative;
+}
+
+.slider-img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+.slider-text-container {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.slider-location {
+    display: flex;
+    align-items: center;
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+
+.place-icon {
+    width: 60px;
+    height: 60px;
+    margin-left: 12px;
+    filter: sepia(1) hue-rotate(10deg) saturate(2);
+}
+
+.slider-subtitle {
+    font-size: 1.8rem;
+    font-weight: normal;
+}
+
+.subscription-message {
+    background-color: #fff8e1;
+    color: #222;
+    border: 1px solid #d4af37;
+    padding: 10px 20px;
+    border-radius: 16px;
+    font-family: 'Varela Round', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    direction: rtl;
+    margin-bottom: 12px;
+    width: fit-content;
+    max-width: 80%;
+    margin-inline: auto;
+    animation: fadeInOut 4s ease-in-out;
+}
+
+.custom-toast {
+  top: 100px;
+  background: #fcfcfc;
+  color: #222;
+  border: 1px solid #d4af37; 
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(191, 163, 74, 0.4);
+  font-family: 'Varela Round', sans-serif;
+  direction: rtl;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;  
+  min-height: 40px;
+  min-width: 600px; 
+  max-width: 90vw; 
+  white-space: nowrap;
+  padding: 8px 16px; 
+}
+
+.custom-toast .Toastify__toast-body {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100%;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+}
+
+.custom-toast-body {
+  font-size: 16px;
+  font-weight: bold;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: calc(100% - 130px); 
+}
+
+.renew-btn {
+  margin: 0; 
+  padding: 6px 12px; 
+  background-color: #bfa34a;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Varela Round', sans-serif;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+  flex-shrink: 0; 
+}
+
+.renew-btn:hover {
+  background-color: #a9903d;
+} */
+
+
+.image-slider {
+    position: relative;
+}
+
+.slider-img {
+    width: 100%;
+    height: 65vh; /* גובה גדול */
+    object-fit: cover;
+}
+
+.slider-text-container {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    text-align: center;
+    text-shadow: 0.3vh 0.3vh 1vh rgba(0, 0, 0, 0.7);
+}
+
+.slider-location {
+    display: flex;
+    align-items: center;
+    font-size: 7vh;
+    font-weight: bold;
+    margin-bottom: 1vh;
+}
+
+.place-icon {
+    width: 5.5vh;
+    height: 5.5vh;
+    margin-left: 1.2vw;
+    filter: sepia(1) hue-rotate(10deg) saturate(2);
+}
+
+.slider-subtitle {
+    font-size: 3vh;
+    font-weight: normal;
+}
+
+.subscription-message {
+    background-color: #fff8e1;
+    color: #222;
+    border: 0.13vh solid #d4af37;
+    padding: 2vh 4vw;
+    border-radius: 3vh;
+    font-family: 'Varela Round', sans-serif;
+    font-size: 2.2vh;
+    font-weight: bold;
+    text-align: center;
+    direction: rtl;
+    margin-bottom: 3vh;
+    width: fit-content;
+    max-width: 80%;
+    margin-inline: auto;
+    animation: fadeInOut 4s ease-in-out;
+}
+
+.custom-toast {
+    top: 6vh;
+    background: #fcfcfc;
+    color: #222;
+    border: 0.13vh solid #d4af37;
+    border-radius: 2vh;
+    box-shadow: 0 0.27vh 0.8vh rgba(191, 163, 74, 0.4);
+    font-family: 'Varela Round', sans-serif;
+    direction: rtl;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 4.5vh;
+    min-width: 50vw;
+    max-width: 90vw;
+    white-space: nowrap;
+    padding: 2vh 4vw;
+}
+
+.custom-toast .Toastify__toast-body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.custom-toast-body {
+    font-size: 2vh;
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: calc(100% - 12vw);
+}
+
+.renew-btn {
+    margin: 0;
+    padding: 1.3vh 3vw;
+    background-color: #bfa34a;
+    color: white;
+    font-size: 2vh;
+    font-weight: bold;
+    border: none;
+    border-radius: 2vh;
+    cursor: pointer;
+    font-family: 'Varela Round', sans-serif;
+    transition: background-color 0.3s ease;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.renew-btn:hover {
+    background-color: #a9903d;
+}

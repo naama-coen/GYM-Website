@@ -1,0 +1,357 @@
+/* .courses-container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 5%;
+    max-width: 1700px; 
+    margin-inline: auto;
+    position: relative; 
+}
+
+.courses-container h1 {
+    font-family: 'Varela Round', sans-serif;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.courses-items-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  padding: 0 20px;
+  justify-items: center;
+  direction: rtl;
+}
+
+.course-item {
+    position: relative;
+    text-align: center;
+    width: 100%; 
+    cursor: pointer;
+}
+
+.course-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 2px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.course-item img:hover {
+    transform: scale(1.05);
+}
+
+.course-label {
+    position: absolute;
+    bottom: 10%;
+    right: 0;
+    left: 0;
+    color: white;
+    padding: 5px 10px;
+    font-size: 22px;
+    font-weight: bold;
+    pointer-events: none; 
+}
+
+.course-description {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(235, 234, 234);
+    color: black;
+    padding: 15px;
+    border-radius: 2px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    overflow-y: auto;
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: center;
+    white-space: pre-line;
+    box-sizing: border-box;
+    pointer-events: none;
+    z-index: 2;
+    font-weight: 700;                    
+    font-family: 'Varela Round', sans-serif;
+    letter-spacing: 0.5px; 
+    font-size: x-large;              
+}
+
+
+
+.course-item:hover .course-description {
+    opacity: 1;
+    pointer-events: auto; 
+    z-index: 10;
+}
+
+.course-button {
+    margin-top: 20%;
+    padding: 15px 22px;
+    width: 35%;
+    color: black;
+    border: 2px solid #bfa14a;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 8px rgba(191, 161, 74, 0.7);
+    user-select: none;
+}
+
+.course-button:hover {
+    border-color: #d4bf6d;
+} 
+
+.course-button:active {
+    transform: scale(0.95);
+}
+
+.popup-inline {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 20;
+}
+
+.popup-box-inline {
+  background-color: white; 
+  border: 1.5px solid #333; 
+  border-radius: 10px;
+  padding: 25px 35px;
+  max-width: 450px;
+  width: 90%;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2); 
+  font-family: 'Varela Round', sans-serif;
+  color: #222; 
+  text-align: center;
+  user-select: none;
+}
+
+.popup-box-inline h2 {
+  font-weight: 700;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.popup-box-inline p {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 25px;
+  white-space: pre-line;
+}
+
+.popup-button-inline {
+  background-color: #333; 
+  border: 2px solid #222;
+  border-radius: 20px;
+  padding: 12px 36px;
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+.popup-button-inline:hover {
+  background-color: #555;
+  transform: scale(1.05);
+  border: 2px solid rgba(191, 161, 74, 0.7);
+}
+
+.popup-button-inline:active {
+  transform: scale(0.95);
+} */
+
+
+.courses-container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 5%;
+    max-width: 90vw; 
+    margin-inline: auto;
+    position: relative; 
+}
+
+.courses-container h1 {
+    font-family: 'Varela Round', sans-serif;
+    text-align: center;
+    margin-bottom: 1.5vh;
+}
+
+.courses-items-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2vh;
+  padding: 0 2vw;
+  justify-items: center;
+  direction: rtl;
+}
+
+.course-item {
+    position: relative;
+    text-align: center;
+    width: 100%; 
+    cursor: pointer;
+}
+
+.course-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.3vh;
+    box-shadow: 0 0.4vh 1vh rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+    margin-bottom: 0.5vh;
+    margin: 0 0 0.5vh 0.5vw;
+    display: block;
+}
+
+.course-item img:hover {
+    transform: scale(1.05);
+}
+
+.course-label {
+    position: absolute;
+    bottom: 10%;
+    right: 0;
+    left: 0;
+    color: white;
+    padding: 0.5vh 0.5vw;
+    font-size: 22px;
+    font-weight: bold;
+    pointer-events: none; 
+}
+
+.course-description {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(235, 234, 234);
+    color: black;
+    padding: 1.2vh;
+    border-radius: 0.2vh;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    overflow-y: auto;
+    font-size: 1vh;
+    line-height: 1.6;
+    text-align: center;
+    white-space: pre-line;
+    box-sizing: border-box;
+    pointer-events: none;
+    z-index: 2;
+    font-weight: 60vw;                    
+    font-family: 'Varela Round', sans-serif;
+    letter-spacing: 0.1vh; 
+    font-size: x-large;              
+}
+
+.course-description p{
+  font-size: 2.5vh;
+  margin-top: 5vh;
+}
+
+.course-item:hover .course-description {
+    opacity: 1;
+    pointer-events: auto; 
+    z-index: 10;
+}
+
+.course-button {
+    margin-top: 20%;
+    padding: 1.2vh 2vw;
+    width: 40%;
+    color: black;
+    border: 0.2vh solid #bfa14a;
+    border-radius: 0.6vh;
+    font-size: 2vh;
+    font-weight: 80vw;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 0.4vh 0.8vh rgba(191, 161, 74, 0.7);
+    user-select: none;
+}
+
+.course-button:hover {
+    border-color: #d4bf6d;
+} 
+
+.course-button:active {
+    transform: scale(0.95);
+}
+
+.popup-inline {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 20;
+}
+
+.popup-box-inline {
+  background-color: white; 
+  border: 1.5px solid #333; 
+  border-radius: 1vh;
+  padding: 2.1vh 3vh;
+  max-width: 30vw;
+  margin-top: 30vh;
+  width: 90%;
+  box-shadow: 0 0.6vh 1.8vh rgba(0, 0, 0, 0.2); 
+  font-family: 'Varela Round', sans-serif;
+  color: #222; 
+  text-align: center;
+  user-select: none;
+}
+
+.popup-box-inline h2 {
+  font-weight: 80vw;
+  font-size: 3vh;
+  margin-bottom: 1.7vh;
+}
+
+.popup-box-inline p {
+  font-weight: 60vw;
+  font-size: 2vh;
+  line-height: 1.4;
+  margin-bottom: 2.1vh;
+  white-space: pre-line;
+}
+
+.popup-button-inline {
+  background-color: #333;
+  border: 0.3vh solid #222;
+  border-radius: 2.5vh;
+  padding: 1.5vh 5vh;
+  font-size: 2vh;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0.8vh 1.5vh rgba(0, 0, 0, 0.3);
+  transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+.popup-button-inline:hover {
+  background-color: #555;
+  transform: scale(1.05);
+  border: 0.3vh solid rgba(191, 161, 74, 0.7);
+}
+
+.popup-button-inline:active {
+  transform: scale(0.95);
+}

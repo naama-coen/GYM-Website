@@ -1,0 +1,498 @@
+/* .calendar-container {
+  font-family: 'Varela Round', sans-serif;
+  background-color: #fcfcfc;
+  padding: 20px;
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  direction: rtl;
+}
+
+.custom-event {
+  background-color: #fcefd5;
+  border: 1px solid #a17c00;
+  border-radius: 12px;
+  padding: 6px 10px;
+  font-size: 14px;
+  color: #111;
+  text-align: right;
+  overflow-wrap: break-word;
+}
+
+.custom-event .event-time {
+  font-weight: bold;
+  color: #8a6d00;
+}
+
+.custom-event .event-title {
+  font-size: 16px;
+  margin-top: 4px;
+}
+
+.custom-event .event-trainer,
+.custom-event .event-room {
+  font-size: 13px;
+  color: #444;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  max-width: 500px;
+  width: 90%;
+  text-align: right;
+  font-family: 'Varela Round', sans-serif;
+}
+
+.calendar-container {
+  font-family: 'Varela Round', sans-serif;
+  background-color: #fcfcfc;
+  padding: 20px;
+  width: 100%;
+  max-width: 1500px;
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  direction: rtl;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.calendar-container h1 {
+  font-size: 28px;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.fc .fc-button {
+  background: linear-gradient(135deg, #d4af37, #bfa34a);
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-family: 'Varela Round', sans-serif;
+  border-radius: 8px;
+  padding: 6px 14px;
+  margin: 0 4px;
+  transition: background-color 0.3s ease;
+}
+
+.fc .fc-button:hover {
+  background-color: #bfa34a;
+}
+
+.fc-toolbar-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #222;
+}
+
+.fc-col-header-cell-cushion {
+  color: #222;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.fc-day-today {
+  background-color: #f5f5f5 !important;
+}
+
+.fc-col-header-cell-cushion,
+.fc-list-day-cushion,
+.fc-list-day-text,
+.fc-list-day-side-text {
+  color: #111;
+  font-weight: bold;
+}
+
+.fc-scrollgrid {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.fc-timegrid-slot-label {
+  color: #222;
+  font-weight: bold;
+  text-align: right;
+  padding-right: 6px;
+}
+
+.custom-event-row {
+  cursor: pointer; 
+  display: flex;
+  align-items: center;     
+  justify-content: center;  
+  gap: 12px;
+  white-space: nowrap;
+  direction: rtl;
+  font-size: 14px;
+  color: #eee;
+  background-color: #444;
+  padding: 12px 20px;        
+  border-radius: 8px;
+  height: 60px;             
+  box-sizing: border-box;    
+}
+
+.event-item {
+  position: relative;
+  padding: 0 8px;
+  display: flex;
+  align-items: center;       
+  height: 100%;              
+  justify-content: center;  
+}
+
+.event-item:not(:first-child)::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  border-right: 1.5px solid rgba(161, 124, 0, 0.8);
+  height: 60%;
+  user-select: none;
+}
+
+.subscription-message {
+  position: fixed;
+  top: 150px;
+  right: 0;
+  left: 0;
+  background-color: #e0c56b;
+  color: #000;
+  padding: 12px 16px;
+  border-radius: 0 0 12px 12px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  z-index: 5000;
+}
+
+.calendar-container {
+  margin-top: 60px;
+}
+
+.custom-toast {
+  top: 100px;
+  background: #fcfcfc;
+  color: #222;
+  border: 1px solid #d4af37;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(191, 163, 74, 0.4);
+  font-family: 'Varela Round', sans-serif;
+  direction: rtl;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 40px;
+  min-width: 600px; 
+  max-width: 90vw; 
+  white-space: nowrap;
+  padding: 8px 16px;
+}
+
+.custom-toast .Toastify__toast-body {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.custom-toast-body {
+  font-size: 16px;
+  font-weight: bold;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: calc(100% - 130px);
+}
+
+.renew-btn {
+  margin: 0;
+  padding: 6px 12px;
+  background-color: #bfa34a;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Varela Round', sans-serif;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.renew-btn:hover {
+  background-color: #a9903d;
+}
+
+.past-event {
+  pointer-events: none; 
+  cursor: default;      
+  opacity: 0.8;        
+}
+
+
+
+ */
+
+ .calendar-container {
+  font-family: 'Varela Round', sans-serif;
+  background-color: #fcfcfc;
+  padding: 2vh 2vw;
+  width: 100%;
+  max-width: 90vw;
+  border-radius: 1.5vh;
+  box-shadow: 0 0.4vh 1.2vh rgba(0, 0, 0, 0.1);
+  direction: rtl;
+  text-align: center;
+  margin: 0 auto;
+  margin-top: 6vh;
+}
+
+.calendar-container h1 {
+  font-size: 3.5vh; /* ~28px */
+  color: #222;
+  margin-bottom: 2vh;
+}
+
+.fc .fc-button {
+  background: linear-gradient(135deg, #d4af37, #bfa34a);
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-family: 'Varela Round', sans-serif;
+  border-radius: 1vh;
+  padding: 0.6vh 1.4vw;
+  margin: 0 0.4vw;
+  transition: background-color 0.3s ease;
+}
+
+.fc .fc-button:hover {
+  background-color: #bfa34a;
+}
+
+.fc-toolbar-title {
+  font-size: 2.5vh; /* ~20px */
+  font-weight: bold;
+  color: #222;
+}
+
+.fc-col-header-cell-cushion {
+  color: #222;
+  font-weight: bold;
+  font-size: 2vh; /* ~16px */
+}
+
+.fc-day-today {
+  background-color: #f5f5f5 !important;
+}
+
+.fc-col-header-cell-cushion,
+.fc-list-day-cushion,
+.fc-list-day-text,
+.fc-list-day-side-text {
+  color: #111;
+  font-weight: bold;
+}
+
+.fc-scrollgrid {
+  background-color: #ffffff;
+  border-radius: 1.2vh;
+  overflow: hidden;
+}
+
+.fc-timegrid-slot-label {
+  color: #222;
+  font-weight: bold;
+  text-align: right;
+  padding-right: 0.6vw;
+}
+
+.custom-event {
+  background-color: #fcefd5;
+  border: 0.15vh solid #a17c00;
+  border-radius: 1.2vh;
+  padding: 0.6vh 1vw;
+  font-size: 1.6vh; /* ~14px */
+  color: #111;
+  text-align: right;
+  overflow-wrap: break-word;
+}
+
+.custom-event .event-time {
+  font-weight: bold;
+  color: #8a6d00;
+}
+
+.custom-event .event-title {
+  font-size: 1.8vh; /* ~16px */
+  margin-top: 0.4vh;
+}
+
+.custom-event .event-trainer,
+.custom-event .event-room {
+  font-size: 1.4vh; /* ~13px */
+  color: #444;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 2.4vh 2vw;
+  border-radius: 1.5vh;
+  box-shadow: 0 0.8vh 2.4vh rgba(0, 0, 0, 0.2);
+  max-width: 50vw;
+  width: 90%;
+  text-align: right;
+  font-family: 'Varela Round', sans-serif;
+}
+
+.custom-event-row {
+  cursor: pointer;
+  display: flex;
+  align-items: center;       /* יישור אנכי למרכז */
+  justify-content: center;   /* יישור אופקי למרכז (השורה כולה) */
+  gap: 1.2vw;
+  white-space: nowrap;
+  direction: rtl;
+  font-size: 1.6vh; /* ~14px */
+  color: #eee;
+  background-color: #444;
+  padding: 1.2vh 2vw;        /* פנימי להגדלת הגובה */
+  border-radius: 0.8vh;
+  height: 6vh;               /* גובה כולל */
+  box-sizing: border-box;    /* padding לא ישפיע על הגובה */
+}
+
+.event-item {
+  position: relative;
+  padding: 0 0.8vw;
+  display: flex;
+  align-items: center;       /* למרכז אנכית */
+  height: 100%;              /* לקחת את כל גובה השורה */
+  justify-content: center;   /* למרכז אופקית */
+}
+
+.event-item:not(:first-child)::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  border-right: 0.15vh solid rgba(161, 124, 0, 0.8);
+  height: 60%;
+  user-select: none;
+}
+
+.subscription-message {
+  position: fixed;
+  top: 15vh;
+  right: 0;
+  left: 0;
+  background-color: #e0c56b;
+  color: #000;
+  padding: 1.2vh 1.6vw;
+  border-radius: 0 0 1.2vh 1.2vh;
+  font-size: 1.6vh; /* ~16px */
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 0.4vh 1.2vh rgba(0, 0, 0, 0.2);
+  z-index: 5000;
+}
+
+.custom-toast {
+  top: 10vh;
+  background: #fcfcfc;
+  color: #222;
+  border: 0.1vh solid #d4af37;
+  border-radius: 1.2vh;
+  box-shadow: 0 0.4vh 1.2vh rgba(191, 163, 74, 0.4);
+  font-family: 'Varela Round', sans-serif;
+  direction: rtl;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 4vh;
+  min-width: 35vw;
+  max-width: 90vw;
+  white-space: nowrap;
+  padding: 0.8vh 1.6vw;
+}
+
+.custom-toast .Toastify__toast-body {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.custom-toast-body {
+  font-size: 1.6vh; /* ~16px */
+  font-weight: bold;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: calc(100% - 13vw);
+}
+
+.renew-btn {
+  margin: 0;
+  padding: 0.6vh 1.2vw;
+  background-color: #bfa34a;
+  color: white;
+  font-size: 1.4vh; /* ~14px */
+  font-weight: bold;
+  border: none;
+  border-radius: 0.8vh;
+  cursor: pointer;
+  font-family: 'Varela Round', sans-serif;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.renew-btn:hover {
+  background-color: #a9903d;
+}
+
+.past-event {
+  pointer-events: none; /* מבטל כל לחיצה */
+  cursor: default;      /* סמן רגיל (לא של כפתור) */
+  opacity: 0.8;         /* נראה דהוי */
+}

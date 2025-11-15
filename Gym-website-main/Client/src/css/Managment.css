@@ -1,0 +1,222 @@
+/* .managment-container {
+  position: fixed;
+  bottom: 55px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 6rem; 
+  background: transparent;
+  padding: 1rem 0;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #333;
+}
+
+.stat-icon svg {
+  width: 54px;
+  height: 54px;
+  color: inherit; 
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 300;
+  margin-top: 0.3rem;
+}
+
+.stat-label {
+  margin-top: 0.3rem;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.welcome-text {
+  text-align: center;
+  margin-top: 5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.welcome-text .main-line {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.welcome-text .sub-line {
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-top: 0.3rem;
+  color: #666;
+}
+
+.manager-profile {
+  position: fixed; 
+  top: 20px;
+  right: 20px;
+  background: #fff;
+  padding: 16px 20px;
+  font-family: 'Varela Round', sans-serif;
+  width: 230px;
+  text-align: right;
+  margin-top: 150px;
+}
+
+.manager-profile strong {
+    font-weight: bold;
+    font-family: 'Arial, sans-serif';
+    color: #222;
+}
+
+.manager-profile h3 {
+  margin-bottom: 12px;
+  color: #d4af37;
+  font-size: 18px;
+}
+
+.manager-profile p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.manager-profile input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+.manager-profile button {
+  background-color: white;
+  color: #222;
+  border: 2px solid #d4af37;
+  padding: 3px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.manager-profile button:hover {
+  background-color: #bfa034;
+}
+ */
+
+ .managment-container {
+  position: fixed;
+  bottom: 6vh; /* קצת פחות גבוה */
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 5vw; /* קצת פחות מרווח */
+  background: transparent;
+  padding: 1.2vh 0;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #333;
+}
+
+.stat-icon svg {
+  width: 4vw;  /* גודל בינוני */
+  height: 4vw;
+  color: inherit; 
+}
+
+.stat-number {
+  font-size: 2.8vh; /* בינוני ונוח */
+  font-weight: 0.5vw;
+  margin-top: 0.5vh;
+  margin-bottom: 0.8vh;
+}
+
+.stat-label {
+  margin-top: 0.5vh;
+  font-size: 2.5vh; /* קריא */
+  font-weight: 500;
+}
+
+.welcome-text {
+  text-align: center;
+  margin-top: 6vh;
+  font-weight: 600;
+  color: #333;
+}
+
+.welcome-text .main-line {
+  font-size: 4.8vh; /* בינוני */
+  font-weight: 700;
+}
+
+.welcome-text .sub-line {
+  font-size: 2.6vh;
+  font-weight: 400;
+  margin-top: 0.5vh;
+  color: #666;
+}
+
+.manager-profile {
+  position: fixed;
+  top: 4vh;
+  right: 3vw;
+  background: #fff;
+  padding: 2vh 1.5vw;
+  font-family: 'Varela Round', sans-serif;
+  width: 20vw; 
+  text-align: right;
+  margin-top: 18vh;
+}
+
+.manager-profile strong {
+  font-weight: bold;
+  font-family: 'Arial, sans-serif';
+  color: #222;
+}
+
+.manager-profile h3 {
+  margin-bottom: 1.2vh;
+  color: #d4af37;
+  font-size: 2.5vh;
+}
+
+.manager-profile p {
+  font-size: 1.6vh;
+  margin: 0.7vh 0;
+}
+
+.manager-profile input {
+  width: 70%;
+  padding: 1.1vh;
+  margin-bottom: 1.1vh;
+  border-radius: 0.9vh;
+  border: 0.15vh solid #ccc;
+  font-family: inherit;
+}
+
+.manager-profile button {
+  background-color: white;
+  color: #222;
+  border: 0.3vh solid #d4af37;
+  padding: 0.6vh 1.5vw;
+  border-radius: 1.2vh;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1.1vh;
+  transition: background-color 0.3s ease;
+}
+
+.manager-profile button:hover {
+  background-color: #bfa034;
+}
+

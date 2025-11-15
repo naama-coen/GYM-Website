@@ -1,0 +1,230 @@
+.contact {
+    direction: rtl;
+    max-width: 40vw;
+    margin: 0 auto;
+    padding: 3vh 2vw;
+    font-family: 'Varela Round', sans-serif;
+    text-align: center;
+}
+
+.contact-title {
+    font-size: 4vh;
+    font-weight: bold;
+    margin-bottom: 4vh;
+    color: #222;
+}
+
+.input-row {
+    display: flex;
+    justify-content: center;
+    gap: 2vh;
+    margin-bottom: 2.5vh;
+    flex-wrap: wrap;
+}
+.input-column
+{
+    display: flex;
+    flex-direction: column;
+}
+.input-row input {
+    padding: 1.5vh 1.5vw;
+    font-size: 2vh;
+    border: 0.1vh solid #000;
+    border-radius: 1vh;
+    flex: 1 1 45%;
+    min-width: 10vw;
+    max-width: 14vw;
+    direction: rtl;
+    text-align: right;
+}
+
+.contact-button {
+    background-color: #d4af37;
+    color: white;
+    font-size: 2.2vh;
+    font-weight: bold;
+    padding: 1.5vh 2vw;
+    border: none;
+    border-radius: 2vh;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 1.5vh;
+}
+
+.contact-button:hover {
+    background-color: #bfa034;
+}
+
+.divider {
+    border: none;
+    height: 0.25vh;
+    background-color: #ccc;
+    margin: 1.5vh 0;
+    width: 80%;
+    margin-inline: auto;
+}
+
+.phone-infoC {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.8vh;
+    padding-top: 1.2vh;
+}
+
+.phone-iconC {
+    width: 28px;
+    height: 28px;
+}
+
+
+.phone-infoC h1 {
+    font-family: 'Varela Round', sans-serif;
+    font-size: 4vh;
+    color: #000;
+    font-weight: 80vw;
+    margin: 0;
+    padding: 2vh 2.2vw;
+}
+
+.success-message {
+    background-color: #fff8e1; 
+    color: #222; 
+    border: 0.2vh solid #d4af37; 
+    padding: 2vh 2.3vw;
+    margin-bottom: 2vh;
+    border-radius: 1.8vh;
+    font-family: 'Varela Round', sans-serif;
+    font-size: 2vh;
+    font-weight: bold;
+    text-align: right;
+    direction: rtl;
+    width: fit-content;
+    max-width: 90%;
+    margin-inline: auto;
+    box-shadow: 0 0.5vh 1vw rgba(0,0,0,0.1);
+    animation: fadeInOut 4s ease-in-out;
+}
+
+@keyframes fadeInOut {
+    0%   { opacity: 0; transform: translateY(-10px); }
+    10%  { opacity: 1; transform: translateY(0); }
+    90%  { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(-10px); }
+}
+
+
+
+
+ /* .contact {
+    direction: rtl;
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 5vh 3vw;
+    font-family: 'Varela Round', sans-serif;
+    text-align: center;
+}
+
+.contact-title {
+    font-size: 3vh;
+    font-weight: bold;
+    margin-bottom: 4vh;
+    color: #222;
+}
+
+.input-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: -0.5vw;
+    margin-bottom: 2vh; 
+}
+
+.input-row input {
+    padding: 1.8vh 1.8vw;
+    font-size: 2vh;
+    border: 0.2vh solid #000;
+    border-radius: 1vh;
+    width: 38%; 
+    min-width: 180px;
+    max-width: 340px;
+    direction: rtl;
+    text-align: right;
+    box-sizing: border-box;
+}
+
+.contact-button {
+    background-color: #d4af37;
+    color: white;
+    font-size: 2.2vh;
+    font-weight: bold;
+    padding: 1.8vh 4vw;
+    border: none;
+    border-radius: 4vw;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 3vh;
+}
+
+.contact-button:hover {
+    background-color: #bfa034;
+}
+
+.divider {
+    border: none;
+    height: 0.3vh;
+    background-color: #ccc;
+    margin: 3vh 0;
+    width: 80%;
+    margin-inline: auto;
+}
+
+.phone-infoC {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2vw;
+    padding-top: 1vh;
+}
+
+.phone-iconC {
+    width: 3.5vh;
+    height: 3.5vh;
+}
+
+.phone-infoC h1 {
+    font-family: 'Varela Round', sans-serif;
+    font-size: 4vh;
+    color: #000;
+    font-weight: 900;
+    margin: 0;
+    padding: 1vh 2vw;
+}
+
+.success-message {
+    background-color: #fff8e1;
+    color: #222;
+    border: 0.25vh solid #d4af37;
+    padding: 2vh 3vw;
+    margin-bottom: 3vh;
+    border-radius: 2vh;
+    font-family: 'Varela Round', sans-serif;
+    font-size: 2vh;
+    font-weight: bold;
+    text-align: right;
+    direction: rtl;
+    width: fit-content;
+    max-width: 90%;
+    margin-inline: auto;
+    box-shadow: 0 0.5vh 1.5vh rgba(0, 0, 0, 0.1);
+    animation: fadeInOut 4s ease-in-out;
+}
+
+@keyframes fadeInOut {
+    0%   { opacity: 0; transform: translateY(-1vh); }
+    10%  { opacity: 1; transform: translateY(0); }
+    90%  { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(-1vh); }
+} */

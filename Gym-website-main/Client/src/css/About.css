@@ -1,0 +1,67 @@
+/* .about-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fcfcfc;
+    color: #222;
+    padding: 4px 64px; 
+    direction: rtl;
+    font-family: 'Varela Round', sans-serif;
+    font-size: x-large;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 2%;
+}
+
+.membership-info {
+    display: flex;
+    justify-content: space-between; 
+    gap: 15px; 
+    text-align: center;
+}
+
+.membership-item {
+    color: #d4af37;
+    font-weight: bold;
+    padding-right: 15px; 
+    border-right: 2px solid #bfa34a; 
+}
+
+.membership-item:first-child {
+    border-right: none; 
+} */
+
+
+ .about-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fcfcfc;
+    color: #222;
+    padding: 0.3vw 4.5vw; 
+    direction: rtl;
+    font-family: 'Varela Round', sans-serif;
+    font-size: 1.4vw; 
+    width: 100%;
+    flex-direction: column;
+    margin-top: 2%;
+}
+
+.membership-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 1vw; 
+    text-align: center;
+}
+
+.membership-item {
+    color: #d4af37;
+    font-weight: bold;
+    padding-right: 1vw; 
+    border-right: 0.15vw solid #bfa34a;
+}
+
+.membership-item:first-child {
+    border-right: none;
+}

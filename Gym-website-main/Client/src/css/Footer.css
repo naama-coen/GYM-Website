@@ -1,0 +1,256 @@
+/* .footer {
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #f0f0f0;
+  padding: 30px 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  text-align: right;
+  direction: rtl;
+  gap: 40px;
+  flex-wrap: nowrap;
+}
+
+
+.common-text {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 20px;
+  color: #555555;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.footer-logo {
+  flex: 0 0 30%;
+  margin-left: auto;
+  margin-right: 100px;
+  text-align: right;
+  padding: 0;
+}
+
+.footer-logo img {
+  width: 120px;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-description {
+  font-size: 16px;
+  margin-top: 0;
+  line-height: 1.6;
+}
+
+.footer-description {
+  font-size: 16px;
+  margin-top: 0;
+  padding-top: 0;
+  line-height: 1.4;
+  max-width: 100%;
+}
+
+.footer-social-icons {
+  margin-top: 15px;
+}
+
+.footer-social-icons img {
+  margin-left: 8px;
+  width: 30px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.footer-social-icons img:hover {
+  opacity: 0.7;
+}
+
+.footer-nav {
+  flex: 0 0 15%;
+  text-align: right;
+  margin-right: 40px;
+}
+
+.footer-nav h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: rgba(191, 163, 74, 0.8);
+}
+
+.footer-nav nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-nav a {
+  color: #f0f0f0;
+  text-decoration: none;
+  margin: 6px 0;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+  text-decoration: underline;
+  color: rgba(191, 163, 74, 0.8);
+}
+
+.footer-contact {
+  flex: 0 0 25%;
+  text-align: right;
+}
+
+.footer-contact h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: rgba(191, 163, 74, 0.8);
+}
+
+.footer-contact-info {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 12px;
+}
+
+.footer-contact-info img {
+  width: 20px;
+  margin-left: 10px;
+}
+
+.footer-contact-info p {
+  font-size: 16px;
+  margin: 0;
+  word-break: break-word;
+}
+
+.footer a,
+.footer p {
+  color: #ffffff;
+} */
+
+
+.footer {
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #f0f0f0;
+  padding: 4vh 5vw;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  text-align: right;
+  direction: rtl;
+  gap: 5vw;
+  flex-wrap: wrap;
+}
+
+.common-text {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 2vh;
+  color: #555555;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.footer-logo {
+  flex: 0 0 25%;
+  margin-left: auto;
+  margin-right: 5vw;
+  text-align: right;
+  padding: 0;
+}
+
+.footer-logo img {
+  width: 12vw;
+  max-width: 120px;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-description {
+  font-size: 1.8vh;
+  line-height: 1.6;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-social-icons {
+  margin-top: 2vh;
+}
+
+.footer-social-icons img {
+  margin-left: 1vw;
+  width: 3vw;
+  max-width: 30px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.footer-social-icons img:hover {
+  opacity: 0.7;
+}
+
+.footer-nav {
+  flex: 0 0 20%;
+  text-align: right;
+  margin-right: 5vw;
+}
+
+.footer-nav h2 {
+  font-size: 2.4vh;
+  margin-bottom: 2vh;
+  color: rgba(191, 163, 74, 0.8);
+}
+
+.footer-nav nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-nav a {
+  color: #f0f0f0;
+  text-decoration: none;
+  margin: 0.5vh 0; 
+  font-size: 1.8vh;
+  transition: color 0.3s ease;
+}
+.footer-nav a:hover {
+  text-decoration: underline;
+  color: rgba(191, 163, 74, 0.8);
+}
+
+.footer-contact {
+  flex: 0 0 25%;
+  text-align: right;
+}
+
+.footer-contact h2 {
+  font-size: 2.4vh;
+  margin-bottom: 2vh;
+  color: rgba(191, 163, 74, 0.8);
+}
+
+.footer-contact-info {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 1.5vh;
+}
+
+.footer-contact-info img {
+  width: 2.5vh;
+  height: auto;
+  margin-left: 1vw;
+}
+
+.footer-contact-info p {
+  font-size: 1.8vh;
+  margin: 0;
+  word-break: break-word;
+}
+
+.footer a,
+.footer p {
+  color: #ffffff;
+}
